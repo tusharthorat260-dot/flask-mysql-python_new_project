@@ -30,6 +30,7 @@ verification.
 ## 🏗️ Application Architecture
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 11 27 09 PM" src="https://github.com/user-attachments/assets/212139bf-42f1-48e5-a242-ab4b619c41ce" />
+
      
 **Request flow:** 1. A user opens the application using the EC2 public
 IP address and port `5000`. 2. Gunicorn accepts the HTTP request and
