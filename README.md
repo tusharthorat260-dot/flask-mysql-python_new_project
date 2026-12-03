@@ -358,6 +358,6 @@ backend, Gunicorn application server, and MySQL-compatible database. The
 included screenshots document the key application pages, database
 verification, and deployment process.
 
-Project: Flask + MySQL Cloud Student Deployment Test
+**Project: Flask + MySQL Cloud Student Deployment Test**
 
-Author: Tushar Thorat
+**Author: Tushar Thorat**
